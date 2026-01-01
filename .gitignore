@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+.xmake/
+*.o
+*.obj
+*.exe
+*.out
+compile_commands.json
+
+# Shared memory dummy files (if any)
+/dev/shm/*
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
